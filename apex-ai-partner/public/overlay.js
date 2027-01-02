@@ -1,3 +1,5 @@
+if (new URLSearchParams(location.search).has('transparent')) document.documentElement.classList.add('transparent');
+
 const settings = await (await fetch('/settings.json')).json();
 const subtitle = document.getElementById('subtitle');
 

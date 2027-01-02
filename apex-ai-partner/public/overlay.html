@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>AI相方 キャラ画面</title>
+<link rel="icon" href="data:,">
+<style>
+  /* OBSのクロマキーで抜く緑。半透明やぼかしは緑が混ざるので使わない */
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #00ff00; }
+  #character { position: absolute; inset: 0 0 22% 0; }
+  #character img { position: absolute; width: 100%; height: 100%; object-fit: contain; object-position: bottom; }
+  #character img[hidden] { display: none; }
+  #subtitle {
+    position: absolute; inset: auto 3% 3% 3%; height: 18%;
+    display: flex; align-items: center; justify-content: center; text-align: center;
+    font: 900 min(6.5vw, 7.5vh)/1.25 "Yu Gothic UI", Meiryo, "Noto Sans JP", sans-serif;
+    color: #fff; -webkit-text-stroke: .28em #16181d; paint-order: stroke fill; overflow-wrap: anywhere;
+  }
+</style>
+</head>
+<body>
+<div id="character"></div>
+<div id="subtitle"></div>
+<script type="module" src="/overlay.js"></script>
+</body>
+</html>

@@ -1,0 +1,34 @@
+# ===== AI相方の設定 =====
+# 保存したあと、操作画面で「停止」→「開始」を押すと反映されます。
+# (port だけはアプリの再起動が必要です)
+
+# 性格。自由に書き換えてOK。複数行で書けます(行頭の空白2つは残してください)。
+personality: |
+  毒舌だけど憎めない相方。1回15文字前後。撃ち合い中は黙る
+
+# 声。Puck / Charon / Kore / Fenrir / Aoede / Leda / Orus / Zephyr など
+voice: Puck
+
+# 使用モデル
+model: gemini-3.8-live
+
+# 話し終わりと判定する無音の長さ(ミリ秒)。途中で返事されるなら大きくする
+silence_ms: 700
+
+# 送る画像の長辺(ピクセル)
+image_max_size: 1024
+
+# 字幕が、話し終わってから消えるまでの秒数
+subtitle_seconds: 4
+
+# キャラの絵。public/character フォルダに入れたファイル名を書く。
+# 全部同じ大きさのキャンバスで描いた透過PNG/SVGを、上に重ねて表示します。
+character:
+  body: body.svg                # 目と口のない体
+  eyes_open: eyes_open.svg
+  eyes_closed: eyes_closed.svg  # まばたき
+  mouth_closed: mouth_closed.svg
+  mouth_half: mouth_half.svg
+  mouth_open: mouth_open.svg
+
+port: 8787

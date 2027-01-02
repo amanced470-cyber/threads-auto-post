@@ -1,0 +1,19 @@
+{
+  "name": "apex-ai-partner",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Apex配信用のAI相方(ローカル実行)",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@google/genai": "^3.12.0",
+    "ws": "^8.23.4",
+    "yaml": "^2.9.1"
+  }
+}

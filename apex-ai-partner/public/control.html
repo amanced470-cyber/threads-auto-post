@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>AI相方 操作画面</title>
+<link rel="icon" href="data:,">
+<style>
+  body { font: 16px/1.7 "Yu Gothic UI", Meiryo, sans-serif; max-width: 620px; margin: 40px auto; padding: 0 20px; background: #17191f; color: #eceef2; }
+  h1 { font-size: 22px; }
+  button { font: inherit; padding: 10px 22px; margin-right: 8px; border: 0; border-radius: 8px; background: #3b4252; color: #fff; cursor: pointer; }
+  button:disabled { opacity: .4; cursor: default; }
+  #start { background: #c8362b; }
+  #status { padding: 12px 16px; margin: 20px 0; border-left: 4px solid #777; background: #222630; overflow-wrap: anywhere; }
+  #status[data-state=ready] { border-color: #43c47a; }
+  #status[data-state=connecting], #status[data-state=reconnecting] { border-color: #e8b339; }
+  #status[data-state=error] { border-color: #ff5b4d; }
+  #preview { max-width: 100%; margin-top: 20px; border-radius: 6px; }
+  li { margin: 4px 0; }
+</style>
+</head>
+<body>
+<h1>AI相方 操作画面</h1>
+<button id="start">開始</button>
+<button id="stop" disabled>停止</button>
+<button id="mic" disabled>マイクをOFFにする</button>
+<div id="status" role="status">停止中</div>
+<ul>
+  <li>「開始」を押して、Apexのウィンドウを選んでください。</li>
+  <li>AIの声はこの画面から出ます。配信中はタブを閉じないでください。</li>
+  <li>声の回り込みを防ぐため、ヘッドホンを使ってください。</li>
+</ul>
+<div>AIに送っている画像:</div>
+<img id="preview" alt="まだ送っていません">
+<script type="module" src="/control.js"></script>
+</body>
+</html>
